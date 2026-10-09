@@ -32,6 +32,12 @@ frontend/android/.gradle/
 frontend/android/local.properties
 capacitor.config.json.backup
 
+# Builds & APKs
+*.apk
+
+# Local Data / DB
+backend/data/*.json
+
 # IDEs & System files
 .vscode/
 .idea/

@@ -153,7 +153,7 @@ class GeminiVisionProvider(VisionAnalyzer):
             client = self._get_client()
 
             models_to_try = []
-            for m in [self.model_name, "gemini-3.5-flash-lite", "gemini-3.7-flash"]:
+            for m in [self.model_name, "gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.7-flash"]:
                 if m and m not in models_to_try:
                     models_to_try.append(m)
 
